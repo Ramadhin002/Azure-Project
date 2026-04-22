@@ -1,0 +1,9 @@
+{
+	"name": "adf-uberproject-dev02",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "86e89008-8c31-4542-ae14-71657f95c81f",
+		"tenantId": "1345b6df-df76-4d2b-93ac-97ab1b24bc38"
+	}
+}
